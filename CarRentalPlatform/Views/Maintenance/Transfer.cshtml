@@ -1,0 +1,31 @@
+﻿@model List<CarRentalPlatform.Models.RepairHistoryViewModel>
+
+<h2>Transfer Repair Cost</h2>
+
+<form method="post">
+    <div class="form-group">
+        <label>From Vehicle ID</label>
+        <input type="number" name="fromId" class="form-control" required />
+    </div>
+
+    <div class="form-group mt-2">
+        <label>To Vehicle ID</label>
+        <input type="number" name="toId" class="form-control" required />
+    </div>
+
+    <div class="form-group mt-2">
+        <label>Amount</label>
+        <input type="number" step="0.01" name="amount" class="form-control" required />
+    </div>
+
+    <button type="submit" class="btn btn-primary mt-3">
+        Transfer
+    </button>
+</form>
+
+@if (ViewBag.Result != null)
+{
+    <hr />
+    <h4>Result:</h4>
+    <pre>@ViewBag.Result</pre>
+}
