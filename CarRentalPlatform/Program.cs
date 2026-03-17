@@ -10,15 +10,32 @@ builder.Services.AddControllersWithViews();
 builder.Services.AddDbContext<CustmerProfileContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("CustomersProfile")));
 
-builder.Services.AddHttpClient("MaintenanceApi", (sp, client) =>
+var gatewayUrl = builder.Configuration["ApiGateway:BaseUrl"]!;
+
+var apiKey = builder.Configuration["ApiGateway:ApiKey"]!;
+
+
+builder.Services.AddHttpClient("MaintenanceApi", client =>
 {
-    var config = sp.GetRequiredService<IConfiguration>();
-    client.BaseAddress = new Uri(config["MaintenanceApi:BaseUrl"]!);
-    client.DefaultRequestHeaders.Add("X-Api-Key", "5214eee0-0f8c-407b-9bc4-3b33db2030a2");
+    client.BaseAddress = new Uri(gatewayUrl);
+    client.DefaultRequestHeaders.Add("X-API-Key", apiKey);
+});
+
+
+builder.Services.AddHttpClient("CustomersApi", client =>
+{
+    client.BaseAddress = new Uri(gatewayUrl);
+    client.DefaultRequestHeaders.Add("X-API-Key", apiKey);
+});
+
+
+builder.Services.AddHttpClient("InventoryApi", client =>
+{
+    client.BaseAddress = new Uri(gatewayUrl);
+    client.DefaultRequestHeaders.Add("X-API-Key", apiKey);
 });
 
 var app = builder.Build();
-
 
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())

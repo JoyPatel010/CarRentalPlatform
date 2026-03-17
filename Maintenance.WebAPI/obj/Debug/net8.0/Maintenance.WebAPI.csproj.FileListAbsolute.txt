@@ -34,3 +34,5 @@ D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenanc
 D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.pdb
 D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.genruntimeconfig.cache
 D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\ref\Maintenance.WebAPI.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\CarRental.Common.Middleware.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\CarRental.Common.Middleware.pdb

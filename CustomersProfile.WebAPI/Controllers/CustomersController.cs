@@ -99,6 +99,12 @@ namespace CustomersProfile.WebAPI.Controllers
             return NoContent();
         }
 
+        [HttpGet("crash")]
+        public IActionResult Crash()
+        {
+            throw new Exception("Test exception");
+        }
+
         private bool CustomerExists(int id)
         {
             return _context.Customers.Any(e => e.Id == id);

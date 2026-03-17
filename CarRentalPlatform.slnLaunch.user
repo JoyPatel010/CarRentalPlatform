@@ -1,0 +1,27 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "CarRentalPlatform\\CarRentalPlatform.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "CustomersProfile.WebAPI\\CustomersProfile.WebAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Inventory.WebAPI\\Inventory.WebAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "CarRental.ApiGateway\\CarRental.ApiGateway.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

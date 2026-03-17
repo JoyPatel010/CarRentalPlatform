@@ -1,5 +1,6 @@
 using CustomersProfile.WebAPI.Models;
 using Microsoft.EntityFrameworkCore;
+using CarRental.Common.Middleware;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -26,6 +27,9 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+
+app.UseMiddleware<GlobalExceptionMiddleware>();
 
 app.UseAuthorization();
 

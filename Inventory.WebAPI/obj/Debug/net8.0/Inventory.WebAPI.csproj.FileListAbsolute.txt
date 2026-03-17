@@ -145,3 +145,5 @@ D:\Programming Distributed Applications Development\CarRentalPlatform\Inventory.
 D:\Programming Distributed Applications Development\CarRentalPlatform\Inventory.WebAPI\obj\Debug\net8.0\Inventory.WebAPI.pdb
 D:\Programming Distributed Applications Development\CarRentalPlatform\Inventory.WebAPI\obj\Debug\net8.0\Inventory.WebAPI.genruntimeconfig.cache
 D:\Programming Distributed Applications Development\CarRentalPlatform\Inventory.WebAPI\obj\Debug\net8.0\ref\Inventory.WebAPI.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\Inventory.WebAPI\bin\Debug\net8.0\CarRental.Common.Middleware.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\Inventory.WebAPI\bin\Debug\net8.0\CarRental.Common.Middleware.pdb

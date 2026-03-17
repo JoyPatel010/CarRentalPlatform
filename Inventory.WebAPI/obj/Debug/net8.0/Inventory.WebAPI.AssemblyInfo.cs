@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Inventory.WebAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+70ba9fa6d6ede605b56c14ef13b6a77b58fdace1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f6a68800af49eda09faf8289fe8250bf1ad58b3b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Inventory.WebAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Inventory.WebAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

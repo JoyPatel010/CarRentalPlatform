@@ -116,19 +116,6 @@
         },
         "additionalProperties": false
       }
-    },
-    "securitySchemes": {
-      "ApiKey": {
-        "type": "apiKey",
-        "description": "Enter API Key",
-        "name": "X-API-Key",
-        "in": "header"
-      }
     }
-  },
-  "security": [
-    {
-      "ApiKey": [ ]
-    }
-  ]
+  }
 }

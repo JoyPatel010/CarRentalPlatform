@@ -88,6 +88,19 @@
         "frameworkReferences": [
           "Microsoft.AspNetCore.App"
         ]
+      },
+      "CarRental.Common.Middleware/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/CarRental.Common.Middleware.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CarRental.Common.Middleware.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.AspNetCore.App"
+        ]
       }
     }
   },
@@ -439,10 +452,16 @@
         "swashbuckle.aspnetcore.swaggerui.6.6.2.nupkg.sha512",
         "swashbuckle.aspnetcore.swaggerui.nuspec"
       ]
+    },
+    "CarRental.Common.Middleware/1.0.0": {
+      "type": "project",
+      "path": "../CarRental.Common.Middleware/CarRental.Common.Middleware.csproj",
+      "msbuildProject": "../CarRental.Common.Middleware/CarRental.Common.Middleware.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net8.0": [
+      "CarRental.Common.Middleware >= 1.0.0",
       "Swashbuckle.AspNetCore >= 6.6.2"
     ]
   },
@@ -477,7 +496,11 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.Common.Middleware\\CarRental.Common.Middleware.csproj": {
+              "projectPath": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.Common.Middleware\\CarRental.Common.Middleware.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

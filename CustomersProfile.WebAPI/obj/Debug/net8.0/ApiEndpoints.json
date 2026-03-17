@@ -107,5 +107,15 @@
       }
     ],
     "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CustomersProfile.WebAPI.Controllers.CustomersController",
+    "Method": "Crash",
+    "RelativePath": "api/Customers/crash",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
   }
 ]

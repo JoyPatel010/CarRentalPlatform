@@ -23,4 +23,8 @@
     <Folder Include="Model\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\CarRental.Common.Middleware\CarRental.Common.Middleware.csproj" />
+  </ItemGroup>
+
 </Project>

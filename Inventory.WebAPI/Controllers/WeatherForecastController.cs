@@ -18,6 +18,12 @@ namespace Inventory.WebAPI.Controllers
             _logger = logger;
         }
 
+        [HttpGet("crash")]
+        public IActionResult Crash()
+        {
+            throw new Exception("Test exception");
+        }
+
         [HttpGet(Name = "GetWeatherForecast")]
         public IEnumerable<WeatherForecast> Get()
         {
