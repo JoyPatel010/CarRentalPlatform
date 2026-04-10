@@ -1,0 +1,24 @@
+D:\Programming Distributed Applications Development\CarRentalPlatform\CarRental.Common.Middleware\obj\Debug\net8.0\CarRental.Common.Middleware.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming Distributed Applications Development\CarRentalPlatform\CarRental.Common.Middleware\obj\Debug\net8.0\CarRental.Common.Middleware.AssemblyInfoInputs.cache
+D:\Programming Distributed Applications Development\CarRentalPlatform\CarRental.Common.Middleware\obj\Debug\net8.0\CarRental.Common.Middleware.AssemblyInfo.cs
+D:\Programming Distributed Applications Development\CarRentalPlatform\CarRental.Common.Middleware\obj\Debug\net8.0\CarRental.Common.Middleware.csproj.CoreCompileInputs.cache
+D:\Programming Distributed Applications Development\CarRentalPlatform\CarRental.Common.Middleware\obj\Debug\net8.0\CarRental.Common.Middleware.sourcelink.json
+D:\Programming Distributed Applications Development\CarRentalPlatform\CarRental.Common.Middleware\bin\Debug\net8.0\CarRental.Common.Middleware.deps.json
+D:\Programming Distributed Applications Development\CarRentalPlatform\CarRental.Common.Middleware\bin\Debug\net8.0\CarRental.Common.Middleware.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\CarRental.Common.Middleware\bin\Debug\net8.0\CarRental.Common.Middleware.pdb
+D:\Programming Distributed Applications Development\CarRentalPlatform\CarRental.Common.Middleware\obj\Debug\net8.0\CarRental.Common.Middleware.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\CarRental.Common.Middleware\obj\Debug\net8.0\refint\CarRental.Common.Middleware.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\CarRental.Common.Middleware\obj\Debug\net8.0\CarRental.Common.Middleware.pdb
+D:\Programming Distributed Applications Development\CarRentalPlatform\CarRental.Common.Middleware\obj\Debug\net8.0\ref\CarRental.Common.Middleware.dll
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\Shared.kernel\CarRental.Common.Middleware\bin\Debug\net8.0\CarRental.Common.Middleware.deps.json
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\Shared.kernel\CarRental.Common.Middleware\bin\Debug\net8.0\CarRental.Common.Middleware.dll
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\Shared.kernel\CarRental.Common.Middleware\bin\Debug\net8.0\CarRental.Common.Middleware.pdb
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\Shared.kernel\CarRental.Common.Middleware\obj\Debug\net8.0\CarRental.Common.Middleware.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\Shared.kernel\CarRental.Common.Middleware\obj\Debug\net8.0\CarRental.Common.Middleware.AssemblyInfoInputs.cache
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\Shared.kernel\CarRental.Common.Middleware\obj\Debug\net8.0\CarRental.Common.Middleware.AssemblyInfo.cs
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\Shared.kernel\CarRental.Common.Middleware\obj\Debug\net8.0\CarRental.Common.Middleware.csproj.CoreCompileInputs.cache
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\Shared.kernel\CarRental.Common.Middleware\obj\Debug\net8.0\CarRental.Common.Middleware.sourcelink.json
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\Shared.kernel\CarRental.Common.Middleware\obj\Debug\net8.0\CarRental.Common.Middleware.dll
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\Shared.kernel\CarRental.Common.Middleware\obj\Debug\net8.0\refint\CarRental.Common.Middleware.dll
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\Shared.kernel\CarRental.Common.Middleware\obj\Debug\net8.0\CarRental.Common.Middleware.pdb
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\Shared.kernel\CarRental.Common.Middleware\obj\Debug\net8.0\ref\CarRental.Common.Middleware.dll

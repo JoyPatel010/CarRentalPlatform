@@ -1,0 +1,76 @@
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\appsettings.json
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\Maintenance.WebAPI.staticwebassets.endpoints.json
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\Maintenance.WebAPI.exe
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\Maintenance.WebAPI.deps.json
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\Maintenance.WebAPI.runtimeconfig.json
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\Maintenance.WebAPI.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\Maintenance.WebAPI.pdb
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.csproj.AssemblyReference.cache
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.AssemblyInfoInputs.cache
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.AssemblyInfo.cs
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.csproj.CoreCompileInputs.cache
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.sourcelink.json
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\scopedcss\bundle\Maintenance.WebAPI.styles.css
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\Maintena.17163641.Up2Date
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\refint\Maintenance.WebAPI.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.pdb
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.genruntimeconfig.cache
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\obj\Debug\net8.0\ref\Maintenance.WebAPI.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\CarRental.Common.Middleware.dll
+D:\Programming Distributed Applications Development\CarRentalPlatform\Maintenance.WebAPI\bin\Debug\net8.0\CarRental.Common.Middleware.pdb
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\bin\Debug\net8.0\appsettings.json
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\bin\Debug\net8.0\Maintenance.WebAPI.staticwebassets.endpoints.json
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\bin\Debug\net8.0\Maintenance.WebAPI.exe
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\bin\Debug\net8.0\Maintenance.WebAPI.deps.json
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\bin\Debug\net8.0\Maintenance.WebAPI.runtimeconfig.json
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\bin\Debug\net8.0\Maintenance.WebAPI.dll
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\bin\Debug\net8.0\Maintenance.WebAPI.pdb
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\bin\Debug\net8.0\CarRental.Common.Middleware.dll
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\bin\Debug\net8.0\CarRental.Common.Middleware.pdb
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.csproj.AssemblyReference.cache
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.AssemblyInfoInputs.cache
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.AssemblyInfo.cs
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.csproj.CoreCompileInputs.cache
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.sourcelink.json
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\scopedcss\bundle\Maintenance.WebAPI.styles.css
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\Maintena.17163641.Up2Date
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.dll
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\refint\Maintenance.WebAPI.dll
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.pdb
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\Maintenance.WebAPI.genruntimeconfig.cache
+C:\Users\patel\OneDrive\Desktop\CarRentalPlatform\WebServices\Maintenance.WebAPI\obj\Debug\net8.0\ref\Maintenance.WebAPI.dll

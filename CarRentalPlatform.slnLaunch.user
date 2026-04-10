@@ -7,19 +7,19 @@
         "Action": "Start"
       },
       {
-        "Path": "CustomersProfile.WebAPI\\CustomersProfile.WebAPI.csproj",
+        "Path": "Shared.kernel\\CarRental.ApiGateway\\CarRental.ApiGateway.csproj",
         "Action": "Start"
       },
       {
-        "Path": "Inventory.WebAPI\\Inventory.WebAPI.csproj",
+        "Path": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\VehicleInventory.WebAPI.csproj",
         "Action": "Start"
       },
       {
-        "Path": "Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
+        "Path": "WebServices\\CustomersProfile.WebAPI\\CustomersProfile.WebAPI.csproj",
         "Action": "Start"
       },
       {
-        "Path": "CarRental.ApiGateway\\CarRental.ApiGateway.csproj",
+        "Path": "WebServices\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
         "Action": "Start"
       }
     ]
