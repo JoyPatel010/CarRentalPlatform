@@ -1,0 +1,210 @@
+name: dockercompose748917897393862517
+services:
+  carrental.gateway:
+    build:
+      context: C:\Users\patel\OneDrive\Desktop\CarRentalPlatform
+      dockerfile: Shared.kernel/CarRental.ApiGateway/Dockerfile
+      args:
+        BUILD_CONFIGURATION: Release
+    container_name: carrental.gateway
+    depends_on:
+      customersprofile.webapi:
+        condition: service_started
+        required: true
+      maintenance.webapi:
+        condition: service_started
+        required: true
+      vehicleinventory.webapi:
+        condition: service_started
+        required: true
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: "8080"
+      ASPNETCORE_HTTPS_PORTS: "8081"
+      ASPNETCORE_URLS: http://+:8080
+    networks:
+      appnetwork: null
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "7038"
+        protocol: tcp
+      - mode: ingress
+        target: 8080
+        protocol: tcp
+      - mode: ingress
+        target: 8081
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: C:\Users\patel\AppData\Roaming/Microsoft/UserSecrets
+        target: /home/app/.microsoft/usersecrets
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\patel\AppData\Roaming/ASP.NET/Https
+        target: /home/app/.aspnet/https
+        read_only: true
+        bind:
+          create_host_path: true
+  carrental.mvc:
+    build:
+      context: C:\Users\patel\OneDrive\Desktop\CarRentalPlatform
+      dockerfile: CarRentalPlatform/Dockerfile
+      args:
+        BUILD_CONFIGURATION: Release
+    container_name: carrental.mvc
+    depends_on:
+      carrental.gateway:
+        condition: service_started
+        required: true
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: "8080"
+      ASPNETCORE_HTTPS_PORTS: "8081"
+      ASPNETCORE_URLS: http://+:8080
+    networks:
+      appnetwork: null
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "7036"
+        protocol: tcp
+      - mode: ingress
+        target: 8080
+        protocol: tcp
+      - mode: ingress
+        target: 8081
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: C:\Users\patel\AppData\Roaming/Microsoft/UserSecrets
+        target: /home/app/.microsoft/usersecrets
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\patel\AppData\Roaming/ASP.NET/Https
+        target: /home/app/.aspnet/https
+        read_only: true
+        bind:
+          create_host_path: true
+  customersprofile.webapi:
+    build:
+      context: C:\Users\patel\OneDrive\Desktop\CarRentalPlatform
+      dockerfile: WebServices/CustomersProfile.WebAPI/Dockerfile
+      args:
+        BUILD_CONFIGURATION: Release
+    container_name: customersprofile.webapi
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: "8080"
+      ASPNETCORE_HTTPS_PORTS: "8081"
+      ASPNETCORE_URLS: http://+:8080
+    networks:
+      appnetwork: null
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "7155"
+        protocol: tcp
+      - mode: ingress
+        target: 8080
+        protocol: tcp
+      - mode: ingress
+        target: 8081
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: C:\Users\patel\AppData\Roaming/Microsoft/UserSecrets
+        target: /home/app/.microsoft/usersecrets
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\patel\AppData\Roaming/ASP.NET/Https
+        target: /home/app/.aspnet/https
+        read_only: true
+        bind:
+          create_host_path: true
+  maintenance.webapi:
+    build:
+      context: C:\Users\patel\OneDrive\Desktop\CarRentalPlatform
+      dockerfile: WebServices/Maintenance.WebAPI/Dockerfile
+      args:
+        BUILD_CONFIGURATION: Release
+    container_name: maintenance.webapi
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: "8080"
+      ASPNETCORE_HTTPS_PORTS: "8081"
+      ASPNETCORE_URLS: http://+:8080
+    networks:
+      appnetwork: null
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "7082"
+        protocol: tcp
+      - mode: ingress
+        target: 8080
+        protocol: tcp
+      - mode: ingress
+        target: 8081
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: C:\Users\patel\AppData\Roaming/Microsoft/UserSecrets
+        target: /home/app/.microsoft/usersecrets
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\patel\AppData\Roaming/ASP.NET/Https
+        target: /home/app/.aspnet/https
+        read_only: true
+        bind:
+          create_host_path: true
+  vehicleinventory.webapi:
+    build:
+      context: C:\Users\patel\OneDrive\Desktop\CarRentalPlatform
+      dockerfile: WebServices/VehicleInventory/VehicleInventory.WebAPI/Dockerfile
+      args:
+        BUILD_CONFIGURATION: Release
+    container_name: vehicleinventory.webapi
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: "8080"
+      ASPNETCORE_HTTPS_PORTS: "8081"
+      ASPNETCORE_URLS: http://+:8080
+    networks:
+      appnetwork: null
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "7095"
+        protocol: tcp
+      - mode: ingress
+        target: 8080
+        protocol: tcp
+      - mode: ingress
+        target: 8081
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: C:\Users\patel\AppData\Roaming/Microsoft/UserSecrets
+        target: /home/app/.microsoft/usersecrets
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\patel\AppData\Roaming/ASP.NET/Https
+        target: /home/app/.aspnet/https
+        read_only: true
+        bind:
+          create_host_path: true
+networks:
+  appnetwork:
+    name: dockercompose748917897393862517_appnetwork
+    driver: bridge

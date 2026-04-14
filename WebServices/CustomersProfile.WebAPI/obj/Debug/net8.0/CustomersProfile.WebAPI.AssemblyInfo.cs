@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("ce45fd78-7f74-4c4f-bb92-65196f8b32e6")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("CustomersProfile.WebAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dec72ff6782861c2cb39d71b963a84a329087ad3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e4b941aa96988996d4fbf457df1b33b9aa196d38")]
 [assembly: System.Reflection.AssemblyProductAttribute("CustomersProfile.WebAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CustomersProfile.WebAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

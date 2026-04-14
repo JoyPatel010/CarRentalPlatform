@@ -1,0 +1,85 @@
+version: '3.8'
+
+services:
+
+  carrental.gateway:
+    build:
+      context: .
+      dockerfile: Shared.kernel/CarRental.ApiGateway/Dockerfile
+      args:
+        BUILD_CONFIGURATION: Release
+    container_name: carrental.gateway
+    ports:
+      - "7038:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+    depends_on:
+      - customersprofile.webapi
+      - maintenance.webapi
+      - vehicleinventory.webapi
+    networks:
+      - appnetwork
+
+  carrental.mvc:
+    build:
+      context: .
+      dockerfile: CarRentalPlatform/Dockerfile
+      args:
+        BUILD_CONFIGURATION: Release
+    container_name: carrental.mvc
+    ports:
+      - "7036:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+    depends_on:
+      - carrental.gateway
+    networks:
+      - appnetwork
+
+  customersprofile.webapi:
+    build:
+      context: .
+      dockerfile: WebServices/CustomersProfile.WebAPI/Dockerfile
+      args:
+        BUILD_CONFIGURATION: Release
+    container_name: customersprofile.webapi
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+    ports:
+      - "7155:8080"
+    networks:
+      - appnetwork
+
+  maintenance.webapi:
+    build:
+      context: .
+      dockerfile: WebServices/Maintenance.WebAPI/Dockerfile
+      args:
+        BUILD_CONFIGURATION: Release
+    container_name: maintenance.webapi
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+    ports:
+      - "7082:8080"
+    networks:
+      - appnetwork
+
+  vehicleinventory.webapi:
+    build:
+      context: .
+      dockerfile: WebServices/VehicleInventory/VehicleInventory.WebAPI/Dockerfile
+      args:
+        BUILD_CONFIGURATION: Release
+    container_name: vehicleinventory.webapi
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+    ports:
+      - "7095:8080"
+    networks:
+      - appnetwork
+
+networks:
+  appnetwork:
+    driver: bridge

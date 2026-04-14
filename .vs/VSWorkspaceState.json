@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Shared.kernel",
+    "\\Shared.kernel\\CarRental.ApiGateway",
+    "\\WebServices\\Maintenance.WebAPI",
+    "\\WebServices\\Maintenance.WebAPI\\Controllers",
+    "\\WebServices\\Maintenance.WebAPI\\Properties",
+    "\\WebServices\\Maintenance.WebAPI\\Services",
+    "\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI",
+    "\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Controllers",
+    "\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Properties"
+  ],
+  "PreviewInSolutionExplorer": false
+}

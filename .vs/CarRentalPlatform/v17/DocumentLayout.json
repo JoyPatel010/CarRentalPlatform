@@ -3,91 +3,139 @@
   "WorkspaceRootPath": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2495AAA9-CCC1-48C4-E99C-1D38A0B24C34}|WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\VehicleInventory.WebAPI.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\webservices\\vehicleinventory\\vehicleinventory.webapi\\vehicleinventory.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{2495AAA9-CCC1-48C4-E99C-1D38A0B24C34}|WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\VehicleInventory.WebAPI.csproj|solutionrelative:webservices\\vehicleinventory\\vehicleinventory.webapi\\vehicleinventory.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\maintenance.webapi-service.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:k8s-manifests\\maintenance.webapi-service.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AF8E0491-59D9-4FD4-7FA8-36011D2CF627}|WebServices\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\webservices\\maintenance.webapi\\maintenance.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{AF8E0491-59D9-4FD4-7FA8-36011D2CF627}|WebServices\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj|solutionrelative:webservices\\maintenance.webapi\\maintenance.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\maintenance-webapi-deployment.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:k8s-manifests\\maintenance-webapi-deployment.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\carrentalplatform.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\carrentalplatform.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\carrental.gateway-service.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:k8s-manifests\\carrental.gateway-service.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\carrental.mvc-service.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:k8s-manifests\\carrental.mvc-service.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\customersprofile.webapi-service.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:k8s-manifests\\customersprofile.webapi-service.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\customersprofile-webapi-deployment.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:k8s-manifests\\customersprofile-webapi-deployment.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\vehicleinventory.webapi-service.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:k8s-manifests\\vehicleinventory.webapi-service.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\Shared.kernel\\CarRental.ApiGateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Shared.kernel\\CarRental.ApiGateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\carrental-mvc-deployment.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:k8s-manifests\\carrental-mvc-deployment.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\carrental-gateway-deployment.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:k8s-manifests\\carrental-gateway-deployment.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\Shared.kernel\\CarRental.ApiGateway\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Shared.kernel\\CarRental.ApiGateway\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\Maintenance.WebAPI\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Controllers\\MaintenanceController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\Maintenance.WebAPI\\Controllers\\MaintenanceController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\Shared.kernel\\CarRental.ApiGateway\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Shared.kernel\\CarRental.ApiGateway\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\Maintenance.WebAPI\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\Maintenance.WebAPI\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\Maintenance.WebAPI\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\Maintenance.WebAPI\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Controllers\\JPVehiclesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Controllers\\JPVehiclesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\Shared.kernel\\CarRental.ApiGateway\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Shared.kernel\\CarRental.ApiGateway\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Services\\FakeRepairHistoryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\Maintenance.WebAPI\\Services\\FakeRepairHistoryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\CustomersProfile.WebAPI\\Models\\Customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\CustomersProfile.WebAPI\\Models\\Customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\CustomersProfile.WebAPI\\Controllers\\CustomersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\CustomersProfile.WebAPI\\Controllers\\CustomersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\CustomersProfile.WebAPI\\Models\\CustmerProfileContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\CustomersProfile.WebAPI\\Models\\CustmerProfileContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\Shared.kernel\\CarRental.Common.Middleware\\GlobalExceptionMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Shared.kernel\\CarRental.Common.Middleware\\GlobalExceptionMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.Infrastructure\\Repositories\\JPVehicleRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\VehicleInventory\\VehicleInventory.Infrastructure\\Repositories\\JPVehicleRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.Application\\Services\\JPVehicleService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\VehicleInventory\\VehicleInventory.Application\\Services\\JPVehicleService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.Infrastructure\\Data\\JPInventoryDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\VehicleInventory\\VehicleInventory.Infrastructure\\Data\\JPInventoryDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\vehicleinventory-webapi-deployment.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:k8s-manifests\\vehicleinventory-webapi-deployment.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.ApiGateway\\Middleware\\ApiKeyMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\models\\usageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\models\\usageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\controllers\\maintenancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\controllers\\maintenancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\views\\maintenance\\usage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\views\\maintenance\\usage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\views\\maintenance\\transfer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\views\\maintenance\\transfer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\views\\maintenance\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\views\\maintenance\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\models\\repairhistoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\models\\repairhistoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|c:\\users\\patel\\onedrive\\desktop\\carrentalplatform\\carrentalplatform\\models\\custmerprofilecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{172A5CCC-F0F7-46F8-98D0-9F94426B87A5}|CarRentalPlatform\\CarRentalPlatform.csproj|solutionrelative:carrentalplatform\\models\\custmerprofilecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.Common.Middleware\\CarRental.Common.Middleware.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
@@ -160,6 +208,114 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CustomersProfile.WebAPI\\Models\\CustmerProfileContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\VehicleInventory.WebAPI.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\VehicleInventory.WebAPI.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\CustomersProfile.WebAPI\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\CustomersProfile.WebAPI\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\CarRentalPlatform.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\CarRentalPlatform.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\docker-compose.override.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:docker-compose.override.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebServices\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Models\\UsageViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Models\\UsageViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Controllers\\MaintenanceController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Controllers\\MaintenanceController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\Maintenance\\Usage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Views\\Maintenance\\Usage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\Maintenance\\Transfer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Views\\Maintenance\\Transfer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\Maintenance\\History.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Views\\Maintenance\\History.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\_ViewImports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Views\\_ViewImports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\_ViewStart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Views\\_ViewStart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\Home\\Privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Views\\Home\\Privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Models\\RepairHistoryViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Models\\RepairHistoryViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Controllers\\CustomersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Controllers\\CustomersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Models\\CustmerProfileContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CarRentalPlatform\\Models\\CustmerProfileContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -169,41 +325,541 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "VehicleInventory.WebAPI",
-              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\VehicleInventory.WebAPI.csproj",
-              "RelativeDocumentMoniker": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\VehicleInventory.WebAPI.csproj",
-              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\VehicleInventory.WebAPI.csproj",
-              "RelativeToolTip": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\VehicleInventory.WebAPI.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-04-10T02:30:35.347Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Maintenance.WebAPI",
-              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
-              "RelativeDocumentMoniker": "WebServices\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
-              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
-              "RelativeToolTip": "WebServices\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-04-10T02:29:17.464Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
               "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "customersprofile.webapi-service.yaml",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\customersprofile.webapi-service.yaml",
+              "RelativeDocumentMoniker": "k8s-manifests\\customersprofile.webapi-service.yaml",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\customersprofile.webapi-service.yaml",
+              "RelativeToolTip": "k8s-manifests\\customersprofile.webapi-service.yaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-04-13T23:36:18.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "customersprofile-webapi-deployment.yaml",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\customersprofile-webapi-deployment.yaml",
+              "RelativeDocumentMoniker": "k8s-manifests\\customersprofile-webapi-deployment.yaml",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\customersprofile-webapi-deployment.yaml",
+              "RelativeToolTip": "k8s-manifests\\customersprofile-webapi-deployment.yaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-04-13T23:36:17.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\Shared.kernel\\CarRental.ApiGateway\\appsettings.json",
+              "RelativeDocumentMoniker": "Shared.kernel\\CarRental.ApiGateway\\appsettings.json",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\Shared.kernel\\CarRental.ApiGateway\\appsettings.json",
+              "RelativeToolTip": "Shared.kernel\\CarRental.ApiGateway\\appsettings.json",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwDEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-12T21:12:21.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "carrental.gateway-service.yaml",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\carrental.gateway-service.yaml",
+              "RelativeDocumentMoniker": "k8s-manifests\\carrental.gateway-service.yaml",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\carrental.gateway-service.yaml",
+              "RelativeToolTip": "k8s-manifests\\carrental.gateway-service.yaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-04-13T18:03:48.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "maintenance-webapi-deployment.yaml",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\maintenance-webapi-deployment.yaml",
+              "RelativeDocumentMoniker": "k8s-manifests\\maintenance-webapi-deployment.yaml",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\maintenance-webapi-deployment.yaml",
+              "RelativeToolTip": "k8s-manifests\\maintenance-webapi-deployment.yaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-04-13T18:40:12.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "maintenance.webapi-service.yaml",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\maintenance.webapi-service.yaml",
+              "RelativeDocumentMoniker": "k8s-manifests\\maintenance.webapi-service.yaml",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\maintenance.webapi-service.yaml",
+              "RelativeToolTip": "k8s-manifests\\maintenance.webapi-service.yaml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-04-13T18:44:58.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "carrental.mvc-service.yaml",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\carrental.mvc-service.yaml",
+              "RelativeDocumentMoniker": "k8s-manifests\\carrental.mvc-service.yaml",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\carrental.mvc-service.yaml",
+              "RelativeToolTip": "k8s-manifests\\carrental.mvc-service.yaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-04-13T18:45:08.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "carrental-gateway-deployment.yaml",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\carrental-gateway-deployment.yaml",
+              "RelativeDocumentMoniker": "k8s-manifests\\carrental-gateway-deployment.yaml",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\carrental-gateway-deployment.yaml",
+              "RelativeToolTip": "k8s-manifests\\carrental-gateway-deployment.yaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-04-13T18:01:54.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "carrental-mvc-deployment.yaml",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\carrental-mvc-deployment.yaml",
+              "RelativeDocumentMoniker": "k8s-manifests\\carrental-mvc-deployment.yaml",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\carrental-mvc-deployment.yaml",
+              "RelativeToolTip": "k8s-manifests\\carrental-mvc-deployment.yaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-04-13T20:13:43.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "vehicleinventory.webapi-service.yaml",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\vehicleinventory.webapi-service.yaml",
+              "RelativeDocumentMoniker": "k8s-manifests\\vehicleinventory.webapi-service.yaml",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\vehicleinventory.webapi-service.yaml",
+              "RelativeToolTip": "k8s-manifests\\vehicleinventory.webapi-service.yaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-04-13T18:13:51.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\Shared.kernel\\CarRental.ApiGateway\\Program.cs",
+              "RelativeDocumentMoniker": "Shared.kernel\\CarRental.ApiGateway\\Program.cs",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\Shared.kernel\\CarRental.ApiGateway\\Program.cs",
+              "RelativeToolTip": "Shared.kernel\\CarRental.ApiGateway\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T19:51:49.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "WebServices\\Maintenance.WebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Program.cs",
+              "RelativeToolTip": "WebServices\\Maintenance.WebAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T20:46:15.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MaintenanceController.cs",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Controllers\\MaintenanceController.cs",
+              "RelativeDocumentMoniker": "WebServices\\Maintenance.WebAPI\\Controllers\\MaintenanceController.cs",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Controllers\\MaintenanceController.cs",
+              "RelativeToolTip": "WebServices\\Maintenance.WebAPI\\Controllers\\MaintenanceController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAADwv0sAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:35:17.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\Shared.kernel\\CarRental.ApiGateway\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Shared.kernel\\CarRental.ApiGateway\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\Shared.kernel\\CarRental.ApiGateway\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Shared.kernel\\CarRental.ApiGateway\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwB0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-13T20:46:44.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Dockerfile",
+              "RelativeDocumentMoniker": "WebServices\\Maintenance.WebAPI\\Dockerfile",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Dockerfile",
+              "RelativeToolTip": "WebServices\\Maintenance.WebAPI\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-13T20:46:14.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "WebServices\\Maintenance.WebAPI\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\appsettings.Development.json",
+              "RelativeToolTip": "WebServices\\Maintenance.WebAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-13T20:46:06.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\appsettings.json",
+              "RelativeToolTip": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-12T22:06:05.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\appsettings.Development.json",
+              "RelativeToolTip": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-13T20:45:34.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "WebServices\\Maintenance.WebAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\appsettings.json",
+              "RelativeToolTip": "WebServices\\Maintenance.WebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-12T22:20:25.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebServices\\Maintenance.WebAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebServices\\Maintenance.WebAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwCIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-12T22:20:29.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "JPVehiclesController.cs",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Controllers\\JPVehiclesController.cs",
+              "RelativeDocumentMoniker": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Controllers\\JPVehiclesController.cs",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Controllers\\JPVehiclesController.cs",
+              "RelativeToolTip": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Controllers\\JPVehiclesController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAADwv0MAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:33:42.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwCYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-11T20:00:16.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\Shared.kernel\\CarRental.ApiGateway\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Shared.kernel\\CarRental.ApiGateway\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\Shared.kernel\\CarRental.ApiGateway\\appsettings.Development.json",
+              "RelativeToolTip": "Shared.kernel\\CarRental.ApiGateway\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-13T18:44:40.013Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 23,
+              "Title": "FakeRepairHistoryService.cs",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Services\\FakeRepairHistoryService.cs",
+              "RelativeDocumentMoniker": "WebServices\\Maintenance.WebAPI\\Services\\FakeRepairHistoryService.cs",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Services\\FakeRepairHistoryService.cs",
+              "RelativeToolTip": "WebServices\\Maintenance.WebAPI\\Services\\FakeRepairHistoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:35:24.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\CustomersProfile.WebAPI\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "WebServices\\CustomersProfile.WebAPI\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\CustomersProfile.WebAPI\\Models\\Customer.cs",
+              "RelativeToolTip": "WebServices\\CustomersProfile.WebAPI\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:35:02.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\CustomersProfile.WebAPI\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "WebServices\\CustomersProfile.WebAPI\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\CustomersProfile.WebAPI\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "WebServices\\CustomersProfile.WebAPI\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:34:59.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CustmerProfileContext.cs",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\CustomersProfile.WebAPI\\Models\\CustmerProfileContext.cs",
+              "RelativeDocumentMoniker": "WebServices\\CustomersProfile.WebAPI\\Models\\CustmerProfileContext.cs",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\CustomersProfile.WebAPI\\Models\\CustmerProfileContext.cs",
+              "RelativeToolTip": "WebServices\\CustomersProfile.WebAPI\\Models\\CustmerProfileContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:34:56.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GlobalExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\Shared.kernel\\CarRental.Common.Middleware\\GlobalExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Shared.kernel\\CarRental.Common.Middleware\\GlobalExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\Shared.kernel\\CarRental.Common.Middleware\\GlobalExceptionMiddleware.cs",
+              "RelativeToolTip": "Shared.kernel\\CarRental.Common.Middleware\\GlobalExceptionMiddleware.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvxcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:34:03.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "JPVehicleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.Infrastructure\\Repositories\\JPVehicleRepository.cs",
+              "RelativeDocumentMoniker": "WebServices\\VehicleInventory\\VehicleInventory.Infrastructure\\Repositories\\JPVehicleRepository.cs",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.Infrastructure\\Repositories\\JPVehicleRepository.cs",
+              "RelativeToolTip": "WebServices\\VehicleInventory\\VehicleInventory.Infrastructure\\Repositories\\JPVehicleRepository.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAADwvz0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:33:30.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "JPVehicleService.cs",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.Application\\Services\\JPVehicleService.cs",
+              "RelativeDocumentMoniker": "WebServices\\VehicleInventory\\VehicleInventory.Application\\Services\\JPVehicleService.cs",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.Application\\Services\\JPVehicleService.cs",
+              "RelativeToolTip": "WebServices\\VehicleInventory\\VehicleInventory.Application\\Services\\JPVehicleService.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAADwv3EAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:33:11.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "JPInventoryDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.Infrastructure\\Data\\JPInventoryDbContext.cs",
+              "RelativeDocumentMoniker": "WebServices\\VehicleInventory\\VehicleInventory.Infrastructure\\Data\\JPInventoryDbContext.cs",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.Infrastructure\\Data\\JPInventoryDbContext.cs",
+              "RelativeToolTip": "WebServices\\VehicleInventory\\VehicleInventory.Infrastructure\\Data\\JPInventoryDbContext.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAADwvzAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:32:58.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Program.cs",
+              "RelativeToolTip": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvxcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:32:23.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "vehicleinventory-webapi-deployment.yaml",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\vehicleinventory-webapi-deployment.yaml",
+              "RelativeDocumentMoniker": "k8s-manifests\\vehicleinventory-webapi-deployment.yaml",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\k8s-manifests\\vehicleinventory-webapi-deployment.yaml",
+              "RelativeToolTip": "k8s-manifests\\vehicleinventory-webapi-deployment.yaml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-04-13T17:59:52.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\CustomersProfile.WebAPI\\Dockerfile",
+              "RelativeDocumentMoniker": "WebServices\\CustomersProfile.WebAPI\\Dockerfile",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\CustomersProfile.WebAPI\\Dockerfile",
+              "RelativeToolTip": "WebServices\\CustomersProfile.WebAPI\\Dockerfile",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-12T22:09:30.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "docker-compose.dcproj",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\docker-compose.dcproj",
+              "RelativeDocumentMoniker": "docker-compose.dcproj",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\docker-compose.dcproj",
+              "RelativeToolTip": "docker-compose.dcproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-12T22:34:35.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-04-12T22:34:41.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "VehicleInventory.WebAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\VehicleInventory.WebAPI.csproj",
+              "RelativeDocumentMoniker": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\VehicleInventory.WebAPI.csproj",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\VehicleInventory.WebAPI.csproj",
+              "RelativeToolTip": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\VehicleInventory.WebAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-13T01:58:50.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "CarRentalPlatform.csproj",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\CarRentalPlatform.csproj",
+              "RelativeDocumentMoniker": "CarRentalPlatform\\CarRentalPlatform.csproj",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\CarRentalPlatform.csproj",
+              "RelativeToolTip": "CarRentalPlatform\\CarRentalPlatform.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-13T22:27:33.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "docker-compose.override.yml",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\docker-compose.override.yml",
+              "RelativeDocumentMoniker": "docker-compose.override.yml",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\docker-compose.override.yml",
+              "RelativeToolTip": "docker-compose.override.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-04-12T22:54:14.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Dockerfile",
+              "RelativeDocumentMoniker": "CarRentalPlatform\\Dockerfile",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Dockerfile",
+              "RelativeToolTip": "CarRentalPlatform\\Dockerfile",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-12T22:37:47.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Dockerfile",
+              "RelativeDocumentMoniker": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Dockerfile",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Dockerfile",
+              "RelativeToolTip": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\Dockerfile",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwBEAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-12T22:09:22.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Maintenance.WebAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
+              "RelativeDocumentMoniker": "WebServices\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
+              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\WebServices\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
+              "RelativeToolTip": "WebServices\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-10T02:29:17.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
               "Title": "WeatherForecastController.cs",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Inventory.WebAPI\\Controllers\\WeatherForecastController.cs",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Inventory.WebAPI\\Controllers\\WeatherForecastController.cs",
@@ -212,7 +868,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 36,
               "Title": "GlobalExceptionMiddleware.cs",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.Common.Middleware\\GlobalExceptionMiddleware.cs",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.Common.Middleware\\GlobalExceptionMiddleware.cs",
@@ -221,7 +877,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 37,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Inventory.WebAPI\\Program.cs",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Inventory.WebAPI\\Program.cs",
@@ -230,7 +886,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 67,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\appsettings.json",
               "RelativeDocumentMoniker": "CarRentalPlatform\\appsettings.json",
@@ -238,12 +894,11 @@
               "RelativeToolTip": "CarRentalPlatform\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-01-29T02:29:40.271Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T02:29:40.271Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 38,
               "Title": "CustomersController.cs",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CustomersProfile.WebAPI\\Controllers\\CustomersController.cs",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CustomersProfile.WebAPI\\Controllers\\CustomersController.cs",
@@ -252,20 +907,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CarRentalPlatform.csproj",
-              "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\CarRentalPlatform.csproj",
-              "RelativeDocumentMoniker": "CarRentalPlatform\\CarRentalPlatform.csproj",
-              "ToolTip": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\CarRentalPlatform.csproj",
-              "RelativeToolTip": "CarRentalPlatform\\CarRentalPlatform.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-02-13T22:27:33.137Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 33,
               "Title": "ApiKeyMiddleware.cs",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.ApiGateway\\Middleware\\ApiKeyMiddleware.cs",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.ApiGateway\\Middleware\\ApiKeyMiddleware.cs",
@@ -274,7 +916,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 34,
               "Title": "CarRental.Common.Middleware.csproj",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.Common.Middleware\\CarRental.Common.Middleware.csproj",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.Common.Middleware\\CarRental.Common.Middleware.csproj",
@@ -283,7 +925,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 39,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CustomersProfile.WebAPI\\Program.cs",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CustomersProfile.WebAPI\\Program.cs",
@@ -292,7 +934,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 40,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Program.cs",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Program.cs",
@@ -301,7 +943,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 68,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Program.cs",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Program.cs",
@@ -309,12 +951,11 @@
               "RelativeToolTip": "CarRentalPlatform\\Program.cs",
               "ViewState": "AgIAABIAAAAAAAAAAAAowCQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T02:38:25.787Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T02:38:25.787Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 41,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\appsettings.json",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\appsettings.json",
@@ -323,7 +964,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 42,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.ApiGateway\\appsettings.json",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.ApiGateway\\appsettings.json",
@@ -332,7 +973,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 43,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.ApiGateway\\Program.cs",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.ApiGateway\\Program.cs",
@@ -341,7 +982,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 44,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.ApiGateway\\Properties\\launchSettings.json",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CarRental.ApiGateway\\Properties\\launchSettings.json",
@@ -350,7 +991,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 45,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CustomersProfile.WebAPI\\Properties\\launchSettings.json",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CustomersProfile.WebAPI\\Properties\\launchSettings.json",
@@ -359,7 +1000,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 46,
               "Title": "MaintenanceController.cs",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Controllers\\MaintenanceController.cs",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Controllers\\MaintenanceController.cs",
@@ -368,7 +1009,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 69,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Properties\\launchSettings.json",
@@ -376,12 +1017,11 @@
               "RelativeToolTip": "CarRentalPlatform\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAgAAAAAAAAAAAAmwBQAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-19T05:27:17.968Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T05:27:17.968Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 47,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Properties\\launchSettings.json",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Properties\\launchSettings.json",
@@ -390,7 +1030,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 48,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Inventory.WebAPI\\Properties\\launchSettings.json",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Inventory.WebAPI\\Properties\\launchSettings.json",
@@ -399,7 +1039,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 49,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CustomersProfile.WebAPI\\appsettings.json",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CustomersProfile.WebAPI\\appsettings.json",
@@ -408,7 +1048,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 50,
               "Title": "Maintenance.WebAPI.http",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Maintenance.WebAPI.http",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Maintenance.WebAPI.http",
@@ -417,7 +1057,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 51,
               "Title": "IRepairHistoryService.cs",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Services\\IRepairHistoryService.cs",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Services\\IRepairHistoryService.cs",
@@ -426,7 +1066,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 52,
               "Title": "RepairHistoryDto.cs",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Models\\RepairHistoryDto.cs",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Models\\RepairHistoryDto.cs",
@@ -435,7 +1075,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 70,
               "Title": "UsageViewModel.cs",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Models\\UsageViewModel.cs",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Models\\UsageViewModel.cs",
@@ -443,12 +1083,11 @@
               "RelativeToolTip": "CarRentalPlatform\\Models\\UsageViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T05:21:05.703Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T05:21:05.703Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 71,
               "Title": "MaintenanceController.cs",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Controllers\\MaintenanceController.cs",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Controllers\\MaintenanceController.cs",
@@ -456,12 +1095,11 @@
               "RelativeToolTip": "CarRentalPlatform\\Controllers\\MaintenanceController.cs",
               "ViewState": "AgIAAB8AAAAAAAAAAAAuwDgAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-13T21:22:53.9Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-13T21:22:53.9Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 72,
               "Title": "Usage.cshtml",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\Maintenance\\Usage.cshtml",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Views\\Maintenance\\Usage.cshtml",
@@ -469,12 +1107,11 @@
               "RelativeToolTip": "CarRentalPlatform\\Views\\Maintenance\\Usage.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-19T04:50:17.899Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T04:50:17.899Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 73,
               "Title": "Transfer.cshtml",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\Maintenance\\Transfer.cshtml",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Views\\Maintenance\\Transfer.cshtml",
@@ -482,12 +1119,11 @@
               "RelativeToolTip": "CarRentalPlatform\\Views\\Maintenance\\Transfer.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-19T04:51:34.41Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T04:51:34.41Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 53,
               "Title": "FakeRepairHistoryService.cs",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Services\\FakeRepairHistoryService.cs",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Services\\FakeRepairHistoryService.cs",
@@ -496,7 +1132,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 54,
               "Title": "Maintenance.WebAPI.csproj",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
@@ -505,7 +1141,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 55,
               "Title": "Maintenance.WebAPI.csproj",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
@@ -514,7 +1150,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 74,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Views\\Shared\\_Layout.cshtml",
@@ -522,12 +1158,11 @@
               "RelativeToolTip": "CarRentalPlatform\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAACgAAAAAAAAAAAAwwDkAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-29T02:27:03.337Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T02:27:03.337Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 75,
               "Title": "History.cshtml",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\Maintenance\\History.cshtml",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Views\\Maintenance\\History.cshtml",
@@ -535,12 +1170,11 @@
               "RelativeToolTip": "CarRentalPlatform\\Views\\Maintenance\\History.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-13T21:23:57.909Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-13T21:23:57.909Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 76,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Controllers\\HomeController.cs",
@@ -548,12 +1182,11 @@
               "RelativeToolTip": "CarRentalPlatform\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-13T23:02:56.147Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-13T23:02:56.147Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 77,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Views\\Home\\Index.cshtml",
@@ -561,12 +1194,11 @@
               "RelativeToolTip": "CarRentalPlatform\\Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-13T21:33:05.577Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-13T21:33:05.577Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 78,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Views\\_ViewImports.cshtml",
@@ -574,12 +1206,11 @@
               "RelativeToolTip": "CarRentalPlatform\\Views\\_ViewImports.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-13T21:32:58.161Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-13T21:32:58.161Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 79,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Views\\_ViewStart.cshtml",
@@ -587,12 +1218,11 @@
               "RelativeToolTip": "CarRentalPlatform\\Views\\_ViewStart.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-13T21:33:00.043Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-13T21:33:00.043Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 80,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\appsettings.Development.json",
               "RelativeDocumentMoniker": "CarRentalPlatform\\appsettings.Development.json",
@@ -600,12 +1230,11 @@
               "RelativeToolTip": "CarRentalPlatform\\appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-13T22:17:16.252Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-13T22:17:16.252Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 81,
               "Title": "Privacy.cshtml",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Views\\Home\\Privacy.cshtml",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Views\\Home\\Privacy.cshtml",
@@ -613,12 +1242,11 @@
               "RelativeToolTip": "CarRentalPlatform\\Views\\Home\\Privacy.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-13T21:33:08.689Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-13T21:33:08.689Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 82,
               "Title": "RepairHistoryViewModel.cs",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Models\\RepairHistoryViewModel.cs",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Models\\RepairHistoryViewModel.cs",
@@ -626,12 +1254,11 @@
               "RelativeToolTip": "CarRentalPlatform\\Models\\RepairHistoryViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-13T21:22:26.176Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-13T21:22:26.176Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 56,
               "Title": "Customer.cs",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CustomersProfile.WebAPI\\Models\\Customer.cs",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CustomersProfile.WebAPI\\Models\\Customer.cs",
@@ -640,7 +1267,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 57,
               "Title": "CustmerProfileContext.cs",
               "DocumentMoniker": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CustomersProfile.WebAPI\\Models\\CustmerProfileContext.cs",
               "ToolTip": "D:\\Programming Distributed Applications Development\\CarRentalPlatform\\CustomersProfile.WebAPI\\Models\\CustmerProfileContext.cs",
@@ -649,7 +1276,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 83,
               "Title": "CustomersController.cs",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Controllers\\CustomersController.cs",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Controllers\\CustomersController.cs",
@@ -657,12 +1284,11 @@
               "RelativeToolTip": "CarRentalPlatform\\Controllers\\CustomersController.cs",
               "ViewState": "AgIAACcAAAAAAAAAAAAIwBcAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T02:22:13.985Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T02:22:13.985Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 84,
               "Title": "CustmerProfileContext.cs",
               "DocumentMoniker": "C:\\Users\\patel\\OneDrive\\Desktop\\CarRentalPlatform\\CarRentalPlatform\\Models\\CustmerProfileContext.cs",
               "RelativeDocumentMoniker": "CarRentalPlatform\\Models\\CustmerProfileContext.cs",
@@ -670,8 +1296,7 @@
               "RelativeToolTip": "CarRentalPlatform\\Models\\CustmerProfileContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T02:21:06.203Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T02:21:06.203Z"
             }
           ]
         }

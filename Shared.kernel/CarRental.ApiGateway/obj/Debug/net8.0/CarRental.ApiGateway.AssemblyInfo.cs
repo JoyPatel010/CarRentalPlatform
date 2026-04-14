@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("f18d6348-7b19-44a8-9703-f46473bcf41a")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("CarRental.ApiGateway")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dec72ff6782861c2cb39d71b963a84a329087ad3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e4b941aa96988996d4fbf457df1b33b9aa196d38")]
 [assembly: System.Reflection.AssemblyProductAttribute("CarRental.ApiGateway")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CarRental.ApiGateway")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

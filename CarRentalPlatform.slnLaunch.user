@@ -4,22 +4,31 @@
     "Projects": [
       {
         "Path": "CarRentalPlatform\\CarRentalPlatform.csproj",
-        "Action": "Start"
+        "Action": "Start",
+        "DebugTarget": "Container (Dockerfile)"
       },
       {
         "Path": "Shared.kernel\\CarRental.ApiGateway\\CarRental.ApiGateway.csproj",
-        "Action": "Start"
+        "Action": "Start",
+        "DebugTarget": "Container (Dockerfile)"
       },
       {
         "Path": "WebServices\\VehicleInventory\\VehicleInventory.WebAPI\\VehicleInventory.WebAPI.csproj",
-        "Action": "Start"
+        "Action": "Start",
+        "DebugTarget": "Container (Dockerfile)"
       },
       {
         "Path": "WebServices\\CustomersProfile.WebAPI\\CustomersProfile.WebAPI.csproj",
-        "Action": "Start"
+        "Action": "Start",
+        "DebugTarget": "Container (Dockerfile)"
       },
       {
         "Path": "WebServices\\Maintenance.WebAPI\\Maintenance.WebAPI.csproj",
+        "Action": "Start",
+        "DebugTarget": "Container (Dockerfile)"
+      },
+      {
+        "Path": "docker-compose.dcproj",
         "Action": "Start"
       }
     ]
